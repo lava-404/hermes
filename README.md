@@ -52,32 +52,3 @@ The index is used to find the nearest known position, after which the log file i
 * Serde
 * bincode
 * Tokio `mpsc`
-
----
-
-## Roadmap
-
-```text
-[✅] WebSocket producer
-[✅] Producer queue
-[✅] Single writer
-[✅] Batch writing
-[✅] Sparse indexing
-[✅] Consumer
-[✅] Segments
-[ ] Crash recovery
-[ ] Log retention
-[ ] WebSocket consumer
-[ ] Producer acknowledgements
-[ ] Topics / partitions
-[ ] Consumer groups
-[ ] Replication
-[ ] Leader election
-[ ] Broker coordination
-```
-
----
-
-## Long-Term Goal
-
-Evolve hermes from a single-node append-only log into a **distributed streaming system** with topics, partitions, replication, consumer groups, and fault tolerance.
